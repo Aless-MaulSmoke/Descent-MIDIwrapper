@@ -125,7 +125,7 @@ descentr.ost   (a zip)
 
 1. Convert your audio to the files you want to use. Ogg Vorbis (`.ogg`) is the format this project was tested with. The code also tries to open `.wav`, `.flac` and `.mp3` through miniaudio, but those were not tested.
 2. Create a folder `music` and put the audio files in it.
-3. Put `tracks.ini` and the `music` folder at the **root** of a zip file. The `path` in `tracks.ini` must match the name inside the zip exactly (`music/game01.ogg`, with forward slashes).
+3. Put `tracks.ini` and the `musics files` at the **root** of a zip file.
 4. Rename the zip from `.zip` to `.ost`.
 5. Copy it to `DOSBox\music\descentr.ost`.
 
@@ -138,7 +138,7 @@ A plain folder works too, which is convenient while you are building the package
 Start the game with the package in place and open `dosbox_midi.log`. For each song you should see:
 
 ```
-[OST] Loaded package: .../music/descentr.ost (26 tracks)
+[OST] Loaded package: .../music/descentr.ost (27 tracks)
 [TRACK DETECTED] Early match after 4 events, hash 0x...
 [AUDIO] Playing 'music/game05.ogg' (loop=1, volume=0.85, ...)
 ```
@@ -157,3 +157,31 @@ If DOSBox crashes, `dosbox_crash.log` appears next to `winmm.dll`. Send it toget
 ## 8. Other games
 
 Only Descent 1 was built and tested. Most of the wrapper is not specific to it (the MIDI interception, the hash fingerprint, the package format), but some rules came from how Descent behaves: how it signals "stop" and how it sends the volume slider. A different game may need changes in `midi_core.c`. The source is published so that you can adapt it.
+
+
+---
+
+## 📥 Complete Addon Download
+
+The complete, ready-to-use music package (including the fully configured `.ost` file and high-quality soundtrack remixes) is not hosted directly in this source repository due to file size constraints. 
+
+You can find the official download links for the full addon pack directly in the description of our **YouTube Playlist**:
+
+▶️ **[Watch the Preview & Download the Addon Pack on YouTube](https://youtube.com)** *(https://www.youtube.com/watch?v=QxOrhPRmh_4&list=PLoz5jEj4cjnZKCWurkopljx7Cm2_hubyU
+)*
+
+> **Note:** Make sure to check the video/playlist description for the latest mirrored download links and installation showcases.
+
+## 👥 Credits
+
+This project was made possible thanks to the collaboration and contributions of the following team members:
+
+* **Aless (MaulSmoke)** – Project Management and Code Review.
+* **Gemini** – Development of the Alpha version.
+* **Claude Code** – Final version development and optimization.
+
+### 📚 Third-Party Libraries
+Special thanks to the authors of the following single-file libraries utilized in this project:
+* **miniaudio.h** (v0.11.26) – Used for high-quality audio playback.
+* **miniz.h/.c** (v3.1.2) – Used for reading the `.ost` (ZIP) packages.
+* **stb_vorbis.c** (v1.25) – Used for Ogg Vorbis decoding.
