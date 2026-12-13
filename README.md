@@ -10,7 +10,7 @@ To learn how a music package is made (capturing the song hashes from the log, wr
 
 ---
 
-# DOSBox Digital OST Wrapper: Manual
+# Manual
 
 This manual explains the basics of how a music package is made: how the song hashes are captured from the log, how `tracks.ini` is written, and how the `.ost` file (for example `descentr.ost`) is assembled. The examples are from Descent 1, the only game this project was built and tested for.
 
