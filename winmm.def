@@ -1,0 +1,24 @@
+; winmm.def  -  Export list of winmm.dll: the MIDI functions the wrapper implements itself.
+;               (All other exports come from winmm_thunks.c.)
+;
+; Part of: DOSBox Digital OST Wrapper
+; Credits: Aless (MaulSmoke) - project management and code review
+;          Gemini            - alpha version
+;          Claude Code       - final version
+; Created: 2026-12-06   Last modified: 2026-12-07
+; License: MIT (see the LICENSE file)
+
+LIBRARY winmm
+EXPORTS
+    midiOutOpen
+    midiOutClose
+    midiOutShortMsg
+    midiOutLongMsg
+    midiOutReset
+    midiOutGetNumDevs
+    midiOutGetDevCapsA
+    midiOutGetDevCapsW
+    midiOutPrepareHeader
+    midiOutUnprepareHeader
+    midiOutGetVolume
+    midiOutSetVolume
