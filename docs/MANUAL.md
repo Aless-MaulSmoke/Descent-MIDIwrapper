@@ -167,7 +167,7 @@ The complete, ready-to-use music package (including the fully configured `.ost` 
 
 You can find the official download links for the full addon pack directly in the description of our **YouTube Playlist**:
 
-▶️ **[Watch the Preview & Download the Addon Pack on YouTube](https://youtube.com)** *(https://www.youtube.com/watch?v=QxOrhPRmh_4&list=PLoz5jEj4cjnZKCWurkopljx7Cm2_hubyU
+▶️ **Watch the Preview & Download the Addon Pack on YouTube: ** *(https://www.youtube.com/watch?v=QxOrhPRmh_4&list=PLoz5jEj4cjnZKCWurkopljx7Cm2_hubyU
 )*
 
 > **Note:** Make sure to check the video/playlist description for the latest mirrored download links and installation showcases.
@@ -185,3 +185,4 @@ Special thanks to the authors of the following single-file libraries utilized in
 * **miniaudio.h** (v0.11.26) – Used for high-quality audio playback.
 * **miniz.h/.c** (v3.1.2) – Used for reading the `.ost` (ZIP) packages.
 * **stb_vorbis.c** (v1.25) – Used for Ogg Vorbis decoding.
+
