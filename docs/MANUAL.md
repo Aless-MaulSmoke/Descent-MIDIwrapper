@@ -113,14 +113,14 @@ An `.ost` file is an ordinary **zip file with the extension renamed to `.ost`**.
 ```
 descentr.ost   (a zip)
   tracks.ini
-  music/
-    descent.ogg
-    briefing.ogg
-    endlevel.ogg
-    endgame.ogg
-    game01.ogg
-    ...
-    game22.ogg
+  readme.txt
+  descent.ogg
+  briefing.ogg
+  endlevel.ogg
+  endgame.ogg
+  game01.ogg
+  ...
+  game22.ogg
 ```
 
 1. Convert your audio to the files you want to use. Ogg Vorbis (`.ogg`) is the format this project was tested with. The code also tries to open `.wav`, `.flac` and `.mp3` through miniaudio, but those were not tested.
