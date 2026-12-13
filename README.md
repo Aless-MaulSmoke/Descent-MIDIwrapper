@@ -1,7 +1,5 @@
 # DOSBox Digital OST Wrapper
 
-Version: 0.1.9-alpha
-
 A small `winmm.dll` proxy for 32-bit DOSBox on Windows. It listens to the MIDI music that a DOS game sends to the sound device, recognizes which song is being played, and plays a high-quality digital recording of that song instead (`.ogg`, `.mp3`, `.wav` or `.flac`), while the original MIDI synthesizer stays silent.
 
 The purpose of this wrapper is to let you play **Descent** with the *"Descent OST - Industrial Metal Remix"* soundtrack, including the Steam and GOG versions of the game, which run inside DOSBox.
@@ -26,7 +24,7 @@ To learn how a music package is made (capturing the song hashes from the log, wr
 
 * Windows with a **32-bit (x86) DOSBox**. Tested with DOSBox 0.74-3.
 * Descent configured for **MIDI / General MIDI** (MPU-401, port 330).
-* A music package with the Industrial Metal Remix audio files *(not included)*.
+* A music package with the Industrial Metal Remix audio files.Download Link: https://www.dropbox.com/scl/fi/ujebvrtrdewh68iai4f2h/d1xr-imr-music-aless.zip?rlkey=ymu05uzob5001nvktbosrt99u&st=4p6oozok&dl=0
 
 ---
 
